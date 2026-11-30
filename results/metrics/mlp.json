@@ -220,7 +220,8 @@
   "params": 10241,
   "best_epoch": 6,
   "train_seconds": 13,
-  "layers": "Dense 128 \u2192 Dense 64 \u2192 Dense 1"
+  "layers": "Dense 128 \u2192 Dense 64 \u2192 Dense 1",
+  "trained_on": "real+forecast weather"
  },
  "saved_at": "2026-11-30T18:47:50Z"
 }
