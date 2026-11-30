@@ -1,0 +1,111 @@
+{
+ "model": "Gradient boosting (Lab 5 champion), each year held out once, weather that happened",
+ "subsets": [
+  "all hours",
+  "festive days (holidays, eves, bridge days, Thanksgiving-New Year)",
+  "sunny middays (10 AM-3 PM, sunlight > 600 W/m\u00b2)",
+  "cold and windy (below 35 \u00b0F, gusts \u2265 15 mph)",
+  "hot afternoons (above 85 \u00b0F)"
+ ],
+ "subset_hours": {
+  "all hours": 33191,
+  "festive days (holidays, eves, bridge days, Thanksgiving-New Year)": 3624,
+  "sunny middays (10 AM-3 PM, sunlight > 600 W/m\u00b2)": 3437,
+  "cold and windy (below 35 \u00b0F, gusts \u2265 15 mph)": 1059,
+  "hot afternoons (above 85 \u00b0F)": 857
+ },
+ "missing_sources": [
+  "Nearby airports"
+ ],
+ "cumulative": [
+  {
+   "step": "Bradley only (the class 11 inputs)",
+   "inputs": 11,
+   "all hours": 105.3,
+   "festive days (holidays, eves, bridge days, Thanksgiving-New Year)": 107.1,
+   "sunny middays (10 AM-3 PM, sunlight > 600 W/m\u00b2)": 163.8,
+   "cold and windy (below 35 \u00b0F, gusts \u2265 15 mph)": 107.7,
+   "hot afternoons (above 85 \u00b0F)": 211.9
+  },
+  {
+   "step": "+ Wind",
+   "inputs": 15,
+   "all hours": 105.0,
+   "festive days (holidays, eves, bridge days, Thanksgiving-New Year)": 106.6,
+   "sunny middays (10 AM-3 PM, sunlight > 600 W/m\u00b2)": 163.7,
+   "cold and windy (below 35 \u00b0F, gusts \u2265 15 mph)": 110.2,
+   "hot afternoons (above 85 \u00b0F)": 208.3
+  },
+  {
+   "step": "+ Festive season",
+   "inputs": 20,
+   "all hours": 104.4,
+   "festive days (holidays, eves, bridge days, Thanksgiving-New Year)": 101.9,
+   "sunny middays (10 AM-3 PM, sunlight > 600 W/m\u00b2)": 163.2,
+   "cold and windy (below 35 \u00b0F, gusts \u2265 15 mph)": 110.4,
+   "hot afternoons (above 85 \u00b0F)": 207.3
+  },
+  {
+   "step": "+ Solar",
+   "inputs": 21,
+   "all hours": 102.2,
+   "festive days (holidays, eves, bridge days, Thanksgiving-New Year)": 99.1,
+   "sunny middays (10 AM-3 PM, sunlight > 600 W/m\u00b2)": 164.4,
+   "cold and windy (below 35 \u00b0F, gusts \u2265 15 mph)": 106.8,
+   "hot afternoons (above 85 \u00b0F)": 212.3
+  }
+ ],
+ "single": [
+  {
+   "source": "Bradley only",
+   "all hours": 105.3,
+   "festive days (holidays, eves, bridge days, Thanksgiving-New Year)": 107.1,
+   "sunny middays (10 AM-3 PM, sunlight > 600 W/m\u00b2)": 163.8,
+   "cold and windy (below 35 \u00b0F, gusts \u2265 15 mph)": 107.7,
+   "hot afternoons (above 85 \u00b0F)": 211.9
+  },
+  {
+   "source": "Bradley + Wind",
+   "all hours": 105.0,
+   "festive days (holidays, eves, bridge days, Thanksgiving-New Year)": 106.6,
+   "sunny middays (10 AM-3 PM, sunlight > 600 W/m\u00b2)": 163.7,
+   "cold and windy (below 35 \u00b0F, gusts \u2265 15 mph)": 110.2,
+   "hot afternoons (above 85 \u00b0F)": 208.3
+  },
+  {
+   "source": "Bradley + Festive season",
+   "all hours": 104.3,
+   "festive days (holidays, eves, bridge days, Thanksgiving-New Year)": 100.8,
+   "sunny middays (10 AM-3 PM, sunlight > 600 W/m\u00b2)": 162.5,
+   "cold and windy (below 35 \u00b0F, gusts \u2265 15 mph)": 105.7,
+   "hot afternoons (above 85 \u00b0F)": 210.4
+  },
+  {
+   "source": "Bradley + Solar",
+   "all hours": 103.7,
+   "festive days (holidays, eves, bridge days, Thanksgiving-New Year)": 107.2,
+   "sunny middays (10 AM-3 PM, sunlight > 600 W/m\u00b2)": 163.7,
+   "cold and windy (below 35 \u00b0F, gusts \u2265 15 mph)": 105.8,
+   "hot afternoons (above 85 \u00b0F)": 215.1
+  }
+ ],
+ "columns": {
+  "Wind": [
+   "wind_gust_mph",
+   "wind_dir_sin",
+   "wind_dir_cos",
+   "feels_like_f"
+  ],
+  "Festive season": [
+   "in_holiday_season",
+   "days_to_christmas",
+   "is_holiday_eve",
+   "is_bridge_day",
+   "is_school_break"
+  ],
+  "Solar": [
+   "solar_wm2"
+  ]
+ },
+ "saved_at": "2026-11-30T18:54:13Z"
+}

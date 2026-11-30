@@ -1,0 +1,4 @@
+# Packages the notebooks need on top of Colab's defaults (Colab already has pandas, numpy, matplotlib, tensorflow/keras)
+scikit-learn==1.6.1
+quantile-forest==1.4.2
+xgboost>=2.0

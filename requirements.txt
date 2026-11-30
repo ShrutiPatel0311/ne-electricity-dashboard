@@ -1,0 +1,11 @@
+# Everything, for running the notebooks and the dashboard locally
+pandas>=2.2
+numpy
+matplotlib
+scikit-learn==1.6.1
+quantile-forest==1.4.2
+xgboost>=2.0
+tensorflow>=2.16
+jupyter
+streamlit>=1.46
+plotly>=5.20
